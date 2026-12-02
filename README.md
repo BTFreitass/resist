@@ -6,13 +6,13 @@ Aplicação web de gestão construída com **React 18**, **TypeScript**, **Vite*
 - **Frontend:** React 18, TypeScript, React Router DOM, Tailwind CSS
 - **Build:** Vite
 - **Backend / Dados:** Firebase (Realtime Database & Hosting)
-- **Utilitários:** date-fns, eact-hot-toast
+- **Utilitários:** `date-fns`, `react-hot-toast`
 
 ## Como executar localmente
-`ash
+```bash
 npm install
 npm run dev
-`
+```
 
 > [!NOTE]
-> O desenvolvimento ativo da aplicação encontra-se na branch claude/resist-management-system-iVKmG.
+> O desenvolvimento ativo da aplicação encontra-se na branch `claude/resist-management-system-iVKmG`.
